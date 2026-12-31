@@ -1,4 +1,4 @@
-# ♟️ Quoridor
+# ♟️ Blockr
 
 A game of passage and obstruction.
 
@@ -18,7 +18,7 @@ A digital implementation of the classic abstract strategy board game. Two player
 
 ## Features
 
-- **Full Quoridor rules** — pawn movement, jumping over an adjacent opponent, side-jumps when a straight jump is blocked
+- **Full Blockr rules** — pawn movement, jumping over an adjacent opponent, side-jumps when a straight jump is blocked
 - **Wall placement** — horizontal and vertical walls spanning two cells, with overlap and cross checks
 - **Path validation** — the game runs a BFS to confirm both players still have a path to their goal before allowing a wall placement
 - **10 walls per player** — shown as pips on each player's card; used walls are dimmed
